@@ -16,8 +16,8 @@ Die Startseite ist jetzt eine deutsche Produktseite, die Rechtsübersicht liegt
 unter `/legal/`. Galerie und Vorschaubild (`og:image`) aus den
 Play-Store-Grafiken seit 06.12.2026. Offen:
 
-- [ ] **Eigene Adresse**, z. B. `ausgetrunken.markono.dev` als Custom Domain auf
-      GitHub Pages. Die alte Adresse leitet GitHub dann selbst um.
+- [x] **Eigene Adresse** `ausgetrunken.markono.dev` seit 06.12.2026 (README →
+      Hosting → Adresse). Die alte Adresse leitet GitHub selbst um.
 - [ ] Englische Fassung der Produktseite, falls die App außerhalb des
       deutschsprachigen Raums beworben wird.
 
@@ -28,9 +28,9 @@ URLs eintragen, dann hängt der Store-Eintrag nicht mehr am Worker:
 
 - [ ] **Store-Konsolen auf die direkten URLs setzen:**
       - Play Console → App-Inhalte → Datenschutzerklärung:
-        `https://markono-code.github.io/Ausgetrunken-Docs/privacy-policy.html`
+        `https://ausgetrunken.markono.dev/privacy-policy.html`
       - Play Console → App-Inhalte → Datensicherheit → Kontolöschung:
-        `https://markono-code.github.io/Ausgetrunken-Docs/delete-account/`
+        `https://ausgetrunken.markono.dev/delete-account/`
       - App Store Connect → App-Datenschutz → Datenschutzrichtlinie: wie Play.
 
 ## 2. Worker abschalten

@@ -1,7 +1,7 @@
 # Ausgetrunken — Dokumentation
 
 Produktseite und Rechtsseiten der Ausgetrunken-App, ausgeliefert über
-GitHub Pages: **https://markono-code.github.io/Ausgetrunken-Docs/**
+GitHub Pages: **https://ausgetrunken.markono.dev/**
 
 Ausgetrunken verbindet Weinliebhaber mit lokalen Weingütern: Winzer pflegen
 Profil, Weinkatalog und Bestand, Kunden entdecken Weingüter in ihrer Nähe und
@@ -100,9 +100,24 @@ Wrangler legt dabei im aktuellen Verzeichnis einen `.wrangler/`-Cache an — nic
 committen. Die frühere Fassung mit den statischen Seiten ist Worker-Version
 `8efcd9c1-164c-46ea-8b39-5cf1b5794996` (`wrangler rollback`).
 
-Beim nächsten App-Release die Links in der App direkt auf diese Seite umstellen
-(Android `SettingsScreen.kt`, iOS `LegalLinks.swift` und `SettingsView.swift`).
-Danach kann der Worker weg, sobald keine alte Version mehr nennenswert im Umlauf ist.
+Der Worker kann weg, sobald keine alte Version mehr nennenswert im Umlauf ist.
+
+### Adresse
+
+Seit 06.12.2026 läuft die Seite unter der eigenen Adresse
+`ausgetrunken.markono.dev` (Datei `CNAME`, gesetzt unter Settings → Pages):
+
+- DNS bei Cloudflare: `CNAME ausgetrunken → markono-code.github.io`, **DNS only**
+  (graue Wolke). Mit Proxy kann GitHub das HTTPS-Zertifikat nicht ausstellen.
+- `markono.dev` ist im GitHub-Konto als Domain verifiziert (TXT-Eintrag
+  `_github-pages-challenge-markono-code`). Der Eintrag bleibt stehen, sonst könnte
+  ein fremdes Repo eine freie Subdomain übernehmen.
+- Die alte Adresse `markono-code.github.io/Ausgetrunken-Docs/…` leitet GitHub
+  selbst per 301 hierher um. Ausgelieferte Apps, Store-Konsolen und der Worker
+  (er zielt noch auf die alte Adresse) funktionieren deshalb weiter. Die App
+  verlinkt ab der nächsten Version direkt (`LegalLinks` auf beiden Plattformen).
+- Die Datei `CNAME` nicht löschen und die Adresse nicht ändern, ohne die App,
+  die Store-Konsolen und `PUBLIC_BASE` in `release-story.py` mitzuziehen.
 
 ## Design-Familie
 
