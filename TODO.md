@@ -26,18 +26,26 @@ Play-Store-Grafiken seit 06.12.2026. Offen:
 Die alten Worker-URLs funktionieren dank Umleitung weiter. Trotzdem die direkten
 URLs eintragen, dann hängt der Store-Eintrag nicht mehr am Worker:
 
-- [ ] **Store-Konsolen auf die direkten URLs setzen:**
-      - Play Console → App-Inhalte → Datenschutzerklärung:
+- [x] **Play Console** (06.12.2026 eingetragen, zur Überprüfung einzureichen unter
+      Veröffentlichungen – Übersicht):
+      - App-Inhalte → Datenschutzerklärung:
         `https://ausgetrunken.markono.dev/privacy-policy.html`
-      - Play Console → App-Inhalte → Datensicherheit → Kontolöschung:
-        `https://ausgetrunken.markono.dev/delete-account/`
-      - App Store Connect → App-Datenschutz → Datenschutzrichtlinie: wie Play.
+      - App-Inhalte → Datensicherheit → Konto-URL löschen und URL zum Löschen
+        von Daten: `https://ausgetrunken.markono.dev/delete-account/`
+- [ ] **App Store Connect, mit der nächsten iOS-Version.** Apple lässt diese
+      Felder nur in einer neuen Version ändern. Stand 06.12.2026 (Version 1.1)
+      zeigen sie noch auf den Worker:
+      - App-Datenschutz → Privacy Policy URL (jetzt
+        `…workers.dev/privacy-policy`): `https://ausgetrunken.markono.dev/privacy-policy.html`
+      - Version → Support URL (jetzt `…workers.dev/`): `https://ausgetrunken.markono.dev/#hilfe`
+      - Version → Marketing URL (leer): `https://ausgetrunken.markono.dev/`
 
 ## 2. Worker abschalten
 
 - [ ] Den Worker `ausgetrunken-legal` erst abschalten, wenn keine App-Version mit
       den alten Links mehr im Umlauf ist: Android bis 0.4.6 und iOS bis zum
-      ersten Build nach dem 17.09.2026.
+      ersten Build nach dem 17.09.2026. Und erst, wenn App Store Connect nicht
+      mehr auf den Worker zeigt (siehe 1.).
 
 ## 3. Inhaltlich
 
