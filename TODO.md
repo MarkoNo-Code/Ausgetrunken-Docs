@@ -15,11 +15,11 @@ Live seit 11.09.2026: GitHub Pages liefert diesen Stand aus, der Worker
 Die Startseite ist jetzt eine deutsche Produktseite, die Rechtsübersicht liegt
 unter `/legal/`. Offen:
 
-- [ ] **Screenshots.** Die Seite hat noch keine App-Bilder. Die vorhandenen in
-      `Ausgetrunken/shared-docs/design/screenshots/` taugen nicht dafür: englische
-      UI, Stand vor 0.5.0, Testdaten („Test Winery Google“) und ein echtes
-      Weingut mit Adresse. Braucht einen Demo-Datensatz mit deutscher UI, aus
-      dem dann auch Store- und Story-Bilder entstehen.
+- [ ] **Screenshots.** Die Seite hat noch keine App-Bilder. Geeignet sind die
+      Play-Store-Grafiken in `Ausgetrunken/shared-docs/design/playstore/DE/`
+      (1080×1920, Demodaten wie „Weingut Falkenstein“), nicht die alten
+      Entwurfs-Screenshots in `shared-docs/design/screenshots/` (englisch, vor
+      0.5.0, Testdaten und ein echtes Weingut mit Adresse).
 - [ ] **`og:image`.** Ohne Vorschaubild sieht ein geteilter Link in Instagram,
       Facebook oder WhatsApp nackt aus. Ein 1200×630-PNG, sobald Screenshots da sind.
 - [ ] **Eigene Adresse**, z. B. `ausgetrunken.markono.dev` als Custom Domain auf
