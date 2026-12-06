@@ -1,6 +1,6 @@
 # Ausgetrunken — Dokumentation
 
-Öffentliche Rechts- und Produktseiten für die Ausgetrunken-App, ausgeliefert über
+Produktseite und Rechtsseiten der Ausgetrunken-App, ausgeliefert über
 GitHub Pages: **https://markono-code.github.io/Ausgetrunken-Docs/**
 
 Ausgetrunken verbindet Weinliebhaber mit lokalen Weingütern: Winzer pflegen
@@ -11,12 +11,21 @@ abonnieren Benachrichtigungen zu ihren Weinen.
 
 | Datei | URL | Inhalt |
 |---|---|---|
-| `index.html` | `/` | Übersicht, verlinkt die drei Dokumente |
-| `about.html` | `/about.html` | Was die App kann, für wen, womit gebaut |
+| `index.html` | `/` | Produktseite (DE): was die App kann, Store-Links, Hilfe & Kontakt |
+| `legal/index.html` | `/legal/` | Übersicht der Rechtsdokumente (EN) |
 | `privacy-policy.html` | `/privacy-policy.html` | Privacy Policy (EN) |
 | `datenschutzerklaerung.html` | `/datenschutzerklaerung.html` | Datenschutzerklärung (DE), inhaltsgleich |
 | `terms-of-service.html` | `/terms-of-service.html` | Terms of Service |
 | `delete-account/index.html` | `/delete-account/` | Kontolöschung, zweisprachig |
+| `about.html` | `/about.html` | Nur noch Weiterleitung auf `/` (alte Links) |
+
+Die Startseite ist zugleich die Zielseite des „Hilfe“-Buttons in beiden Apps
+(`LegalLinks.HELP` / `LegalLinks.help`). Deshalb steht der Abschnitt
+„Hilfe & Kontakt“ (`#hilfe`) auf ihr und darf nicht wegfallen. Sie ist auch der
+Link für Bios und Beiträge auf Instagram, Facebook und TikTok.
+
+Die URLs der Rechtsdokumente sind in den Store-Konsolen und in den Apps
+eingetragen und dürfen sich nicht ändern.
 
 Die Löschseite ist Pflichtbestandteil für Google Play und den App Store — sie muss
 ohne Login und ohne installierte App erreichbar bleiben.
@@ -29,8 +38,9 @@ Ausgetrunken-Docs/
 │   ├── css/docs.css     # das gesamte Design, ein File
 │   ├── js/docs.js       # nur Theme-Umschalter und Jahreszahl
 │   └── img/             # App-Icon und Favicon
-├── index.html
-├── about.html
+├── index.html           # Produktseite (DE)
+├── legal/index.html     # Übersicht Rechtliches (EN)
+├── about.html           # Weiterleitung auf /
 ├── privacy-policy.html
 ├── datenschutzerklaerung.html
 ├── terms-of-service.html

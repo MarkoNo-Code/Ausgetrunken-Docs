@@ -1,18 +1,22 @@
 <!DOCTYPE html>
-<html lang="en" data-theme="auto">
+<html lang="de" data-theme="auto">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-<title>Ausgetrunken — Legal &amp; Privacy</title>
-<meta name="description" content="Privacy policy, terms of service and product information for Ausgetrunken, the app connecting wine enthusiasts with local wineries.">
+<title>Ausgetrunken — Weingüter, Weine und Events in deiner Nähe</title>
+<meta name="description" content="Ausgetrunken verbindet Weinliebhaber mit Weingütern: Weingüter auf der Karte entdecken, Weine stöbern, zu Weinproben anmelden. Für Winzer: Profil, Weinkatalog und Events mit QR-Check-in. Für Android und iOS.">
 <meta name="author" content="Marko Nonninger">
 <link rel="canonical" href="https://markono-code.github.io/Ausgetrunken-Docs/">
 
 <meta property="og:type" content="website">
+<meta property="og:locale" content="de_DE">
 <meta property="og:url" content="https://markono-code.github.io/Ausgetrunken-Docs/">
-<meta property="og:title" content="Ausgetrunken — Legal &amp; Privacy">
-<meta property="og:description" content="Privacy policy, terms of service and product information for Ausgetrunken.">
+<meta property="og:title" content="Ausgetrunken — Weingüter, Weine und Events in deiner Nähe">
+<meta property="og:description" content="Weingüter entdecken, Weine stöbern, zu Weinproben anmelden. Für Android und iOS.">
+
+<!-- Safari on iOS shows its own "Open / Get" banner for the app. -->
+<meta name="apple-itunes-app" content="app-id=6770325921">
 
 <meta name="theme-color" content="#fdfbf7" media="(prefers-color-scheme: light)">
 <meta name="theme-color" content="#121111" media="(prefers-color-scheme: dark)">
@@ -39,30 +43,30 @@
 
 <body>
 
-<a class="skip-link" href="#main">Skip to content</a>
+<a class="skip-link" href="#main">Zum Inhalt springen</a>
 
 <!-- ============================================================ HEADER ==== -->
 <header class="site-header">
   <div class="shell site-header__inner">
 
-    <a class="brand" href="./" aria-label="Ausgetrunken documentation — home">
+    <a class="brand" href="./" aria-label="Ausgetrunken — Startseite">
       <img class="brand__logo" src="assets/img/ausgetrunken-icon.svg" alt="" width="32" height="32">
       <span>
         <span class="brand__text">Ausgetrunken</span>
-        <span class="brand__sub">Legal &amp; Privacy</span>
+        <span class="brand__sub">Wein &amp; Weingüter</span>
       </span>
     </a>
 
-    <nav class="site-nav" aria-label="Documents">
-      <a class="site-nav__link" href="about.html">About</a>
-      <a class="site-nav__link" href="privacy-policy.html">Privacy</a>
-      <a class="site-nav__link" href="terms-of-service.html">Terms</a>
-      <a class="site-nav__link" href="delete-account/">Delete account</a>
+    <nav class="site-nav" aria-label="Seitenbereiche">
+      <a class="site-nav__link" href="#entdecken">Entdecken</a>
+      <a class="site-nav__link" href="#events">Events</a>
+      <a class="site-nav__link" href="#weingueter">Für Weingüter</a>
+      <a class="site-nav__link" href="#hilfe">Hilfe</a>
     </nav>
 
     <div class="header-tools">
       <button type="button" class="icon-btn" id="themeToggle"
-              aria-label="Colour theme: automatic" title="Colour theme: automatic">
+              aria-label="Farbschema: automatisch" title="Farbschema: automatisch">
         <svg class="icon icon--sun" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
           <circle cx="12" cy="12" r="4.2"/>
           <path d="M12 2.2v2.4M12 19.4v2.4M2.2 12h2.4M19.4 12h2.4M5.1 5.1l1.7 1.7M17.2 17.2l1.7 1.7M18.9 5.1l-1.7 1.7M6.8 17.2l-1.7 1.7"/>
@@ -79,170 +83,236 @@
 <main id="main">
 
   <!-- ========================================================== HERO ==== -->
-  <section class="doc-hero">
+  <section class="doc-hero doc-hero--landing">
     <div class="shell doc-hero__inner">
-      <p class="kicker kicker--onDark">Documentation</p>
-      <h1>Legal &amp; Privacy</h1>
-      <p class="doc-hero__lead">
-        Ausgetrunken connects wine enthusiasts with local wineries. Everything
-        the app is obliged to tell you lives here: what it stores, what the rules
-        are, and how to reach a person about either.
-      </p>
+      <div class="doc-hero__text">
+        <p class="kicker kicker--onDark">Die App für Wein &amp; Weingüter</p>
+        <h1>Weingüter in deiner Nähe entdecken.</h1>
+        <p class="doc-hero__lead">
+          Ausgetrunken ist dein Begleiter in der Welt des Weins: Finde Weingüter
+          auf der Karte, stöbere durch ihre Weine und melde dich zu Weinproben
+          und Kellerführungen an. Und wenn du selbst ein Weingut führst, zeigst
+          du hier, was du im Keller hast.
+        </p>
 
-      <div class="doc-meta">
-        <span class="doc-meta__item">
-          <span class="doc-meta__key">App</span>
-          <span class="doc-meta__val">Ausgetrunken</span>
-        </span>
-        <span class="doc-meta__item">
-          <span class="doc-meta__key">Platforms</span>
-          <span class="doc-meta__val">Android &amp; iOS</span>
-        </span>
-        <span class="doc-meta__item">
-          <span class="doc-meta__key">Contact</span>
-          <span class="doc-meta__val"><a href="mailto:ausgetrunken@markono.dev">ausgetrunken@markono.dev</a></span>
-        </span>
+        <div class="btn-row">
+          <a class="btn btn--primary" href="https://play.google.com/store/apps/details?id=com.ausgetrunken" rel="noopener">
+            <svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+              <path d="M12 3.5v11M7.5 10.5 12 15l4.5-4.5M5 19.5h14"/>
+            </svg>
+            Bei Google Play
+          </a>
+          <a class="btn btn--primary" href="https://apps.apple.com/app/ausgetrunken/id6770325921" rel="noopener">
+            <svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+              <path d="M12 3.5v11M7.5 10.5 12 15l4.5-4.5M5 19.5h14"/>
+            </svg>
+            Im App Store
+          </a>
+        </div>
+
+        <div class="doc-meta">
+          <span class="doc-meta__item">
+            <span class="doc-meta__key">Für</span>
+            <span class="doc-meta__val">Android &amp; iOS</span>
+          </span>
+          <span class="doc-meta__item">
+            <span class="doc-meta__key">Preis</span>
+            <span class="doc-meta__val">Kostenlos für Weinliebhaber</span>
+          </span>
+        </div>
+      </div>
+
+      <!-- Decorative: a wine label carrying the brand. Everything on it is also
+           said in the text beside it, so screen readers skip it. -->
+      <div class="label-card" aria-hidden="true">
+        <img class="label-card__icon" src="assets/img/ausgetrunken-icon.svg" alt="" width="72" height="72">
+        <p class="label-card__kicker">Weingüter · Weine · Events</p>
+        <p class="label-card__name">Ausgetrunken</p>
+        <span class="label-card__rule"></span>
+        <p class="label-card__line">Entdecken, verkosten, wiederkommen</p>
       </div>
     </div>
   </section>
 
-  <!-- ===================================================== DOCUMENTS ==== -->
-  <section class="section">
+  <!-- ===================================================== DISCOVER ==== -->
+  <section class="section" id="entdecken">
     <div class="shell">
-      <p class="kicker">Documents</p>
-      <h2 class="section__title">Choose a document</h2>
+      <p class="kicker">Für Weinliebhaber</p>
+      <h2 class="section__title">Vom Weinberg bis ins Glas</h2>
       <p class="section__intro">
-        What the app is, what it does with your data, the terms you agree to by
-        using it — and how to remove your account entirely.
+        Alles, was du brauchst, um ein Weingut zu finden, seine Weine kennenzulernen
+        und es nicht wieder aus den Augen zu verlieren.
       </p>
 
-      <div class="doc-cards">
+      <div class="info-grid info-grid--four">
+        <div class="info-tile">
+          <svg class="icon info-tile__icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+            <path d="M12 21s-6.5-5.6-6.5-11a6.5 6.5 0 0 1 13 0c0 5.4-6.5 11-6.5 11z"/>
+            <circle cx="12" cy="10" r="2.4"/>
+          </svg>
+          <h3>Weingüter auf der Karte</h3>
+          <p>Entdecke Weingüter in deiner Nähe auf einer interaktiven Karte, mit Adresse, Fotos und direktem Kontakt.</p>
+        </div>
 
-        <a class="doc-card" href="about.html">
-          <svg class="icon doc-card__icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+        <div class="info-tile">
+          <svg class="icon info-tile__icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
             <path d="M7 3.5h10v5a5 5 0 0 1-10 0zM7 8.5h10M12 13.5v6M8.5 20.5h7"/>
           </svg>
-          <h3 class="doc-card__title">About Ausgetrunken</h3>
-          <p class="doc-card__text">
-            What the app does for winery owners and for wine lovers, how it is
-            built, and what is still in development.
-          </p>
-          <span class="doc-card__go">
-            Read more
-            <svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
-              <path d="M5 12h13M12.5 5.5 19 12l-6.5 6.5"/>
-            </svg>
-          </span>
-        </a>
+          <h3>Weine stöbern</h3>
+          <p>Rebsorte, Jahrgang und Preis auf einen Blick. Filtere nach Weinart und finde, was dir schmeckt.</p>
+        </div>
 
-        <a class="doc-card" href="privacy-policy.html">
-          <svg class="icon doc-card__icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
-            <rect x="4" y="10.5" width="16" height="10" rx="2"/>
-            <path d="M7.8 10.5V7.2a4.2 4.2 0 0 1 8.4 0v3.3"/>
+        <div class="info-tile">
+          <svg class="icon info-tile__icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+            <path d="M12 20s-7.5-4.6-7.5-10.1A4.3 4.3 0 0 1 12 7.2a4.3 4.3 0 0 1 7.5 2.7C19.5 15.4 12 20 12 20z"/>
           </svg>
-          <h3 class="doc-card__title">Privacy Policy</h3>
-          <p class="doc-card__text">
-            What data is collected from winery owners and customers, where it is
-            stored, how long it is kept, and the rights you have over it.
-          </p>
-          <span class="doc-card__go">
-            Read the policy
-            <svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
-              <path d="M5 12h13M12.5 5.5 19 12l-6.5 6.5"/>
-            </svg>
-          </span>
-        </a>
+          <h3>Merken und folgen</h3>
+          <p>Speichere deine Lieblingsweine und -weingüter und erfahre als Erste:r von neuen Events der Weingüter, denen du folgst.</p>
+        </div>
 
-        <a class="doc-card" href="datenschutzerklaerung.html" hreflang="de" lang="de">
-          <svg class="icon doc-card__icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
-            <rect x="4" y="10.5" width="16" height="10" rx="2"/>
-            <path d="M7.8 10.5V7.2a4.2 4.2 0 0 1 8.4 0v3.3"/>
+        <div class="info-tile">
+          <svg class="icon info-tile__icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+            <path d="m12 3.6 2.5 5.1 5.6.8-4.1 4 1 5.6-5-2.7-5 2.7 1-5.6-4.1-4 5.6-.8z"/>
           </svg>
-          <h3 class="doc-card__title">Datenschutzerklärung</h3>
-          <p class="doc-card__text">
-            Die Privacy Policy auf Deutsch: welche Daten erhoben werden, wer sie
-            verarbeitet, wie lange sie gespeichert werden und welche Rechte du hast.
-          </p>
-          <span class="doc-card__go">
-            Zur Erklärung
-            <svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
-              <path d="M5 12h13M12.5 5.5 19 12l-6.5 6.5"/>
-            </svg>
-          </span>
-        </a>
-
-        <a class="doc-card" href="terms-of-service.html">
-          <svg class="icon doc-card__icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
-            <path d="M13.5 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8.5z"/>
-            <path d="M13.5 3v5.5H19M8.8 13.2h6.4M8.8 16.6h6.4"/>
-          </svg>
-          <h3 class="doc-card__title">Terms of Service</h3>
-          <p class="doc-card__text">
-            Account types, age requirements, what the app does and does not
-            facilitate, and the rules for winery content.
-          </p>
-          <span class="doc-card__go">
-            Read the terms
-            <svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
-              <path d="M5 12h13M12.5 5.5 19 12l-6.5 6.5"/>
-            </svg>
-          </span>
-        </a>
-
-        <a class="doc-card" href="delete-account/">
-          <svg class="icon doc-card__icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
-            <path d="M4.5 6.8h15M9.5 6.8V4.6h5v2.2M6.6 6.8l.9 12.1a1.6 1.6 0 0 0 1.6 1.5h5.8a1.6 1.6 0 0 0 1.6-1.5l.9-12.1M10.3 10.4v6.3M13.7 10.4v6.3"/>
-          </svg>
-          <h3 class="doc-card__title">Delete your account</h3>
-          <p class="doc-card__text">
-            How to remove your account and everything attached to it — in the
-            app on either platform, or by email if you lost access.
-          </p>
-          <span class="doc-card__go">
-            How deletion works
-            <svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
-              <path d="M5 12h13M12.5 5.5 19 12l-6.5 6.5"/>
-            </svg>
-          </span>
-        </a>
-
+          <h3>Bewerten</h3>
+          <p>Bewerte Weine und teile deine Eindrücke mit anderen Weinliebhabern.</p>
+        </div>
       </div>
     </div>
   </section>
 
-  <!-- ======================================================= SUPPORT ==== -->
+  <!-- ======================================================== EVENTS ==== -->
+  <section class="section section--alt" id="events">
+    <div class="shell">
+      <p class="kicker">Events</p>
+      <h2 class="section__title">Weinproben, Kellerführungen und mehr</h2>
+      <p class="section__intro">
+        Weingüter laden in der App zu ihren Veranstaltungen ein. Anmelden ist für
+        dich kostenlos, und die Eintrittskarte trägst du auf dem Handy.
+      </p>
+
+      <ol class="steps">
+        <li class="step">
+          <h3>Event finden</h3>
+          <p>Events in deiner Nähe erscheinen direkt beim Entdecken, mit Datum, Ort und allem, was dich erwartet.</p>
+        </li>
+        <li class="step">
+          <h3>Kostenlos anmelden</h3>
+          <p>Ein Tipp genügt. Ist das Event voll, kommst du auf die Warteliste.</p>
+        </li>
+        <li class="step">
+          <h3>Nichts vergessen</h3>
+          <p>Übernimm das Event in deinen Kalender. Am Vortag erinnert dich die App.</p>
+        </li>
+        <li class="step">
+          <h3>QR-Code zeigen</h3>
+          <p>Am Eingang zeigst du deinen QR-Code, und das Weingut checkt dich ein.</p>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <!-- ===================================================== WINERIES ==== -->
+  <section class="section" id="weingueter">
+    <div class="shell">
+      <p class="kicker">Für Winzer &amp; Weingüter</p>
+      <h2 class="section__title">Zeig, was du im Keller hast</h2>
+      <p class="section__intro">
+        Dein Weingut, deine Weine und deine Veranstaltungen an einem Ort, und
+        die Menschen, die sich dafür interessieren, erfahren davon.
+      </p>
+
+      <div class="feature-grid">
+        <div class="feature-card">
+          <h3>Dein Weingut in der App</h3>
+          <ul>
+            <li><strong>Weingutprofil</strong> Mit Fotos, Kontaktdaten und Standort auf der Karte</li>
+            <li><strong>Weinkatalog</strong> Jeder Wein mit Beschreibung, Jahrgang, Preis und Fotos</li>
+            <li><strong>Bestand</strong> Halte deine Mengen aktuell</li>
+          </ul>
+        </div>
+
+        <div class="feature-card">
+          <h3>Events, die sich füllen</h3>
+          <ul>
+            <li><strong>Veröffentlichen</strong> Weinprobe, Kellerführung oder Hoffest, mit Fotos</li>
+            <li><strong>Gästeliste</strong> Behalte Anmeldungen und Warteliste im Blick</li>
+            <li><strong>QR-Check-in</strong> Gäste am Eingang mit der Handykamera einchecken</li>
+            <li><strong>Änderungen mitteilen</strong> Deine Gäste erfahren es, wenn sich etwas ändert</li>
+          </ul>
+        </div>
+
+        <div class="feature-card">
+          <h3>Ausgetrunken Premium</h3>
+          <ul>
+            <li><strong>Push-Nachricht</strong> An alle, die einen deiner Weine gespeichert haben</li>
+            <li><strong>Follower</strong> Sieh, wie viele Menschen deinem Weingut folgen</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="callout">
+        <span class="callout__label">Was es kostet</span>
+        <p>
+          Profil und Weinkatalog sind kostenlos. Das Veröffentlichen eines Events ist
+          ein einmaliger Kauf in der App, und <strong>deine ersten zwei Events sind
+          kostenlos</strong>. Premium gibt es als Monats- oder Jahresabo, die aktuellen
+          Preise siehst du im Store.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- =========================================================== CTA ==== -->
   <section class="section section--alt">
     <div class="shell">
-      <p class="kicker">Support</p>
-      <h2 class="section__title">Getting in touch</h2>
+      <div class="cta">
+        <p class="kicker kicker--onDark">Jetzt laden</p>
+        <h2>Dein nächstes Lieblingsweingut wartet.</h2>
+        <p>
+          Ausgetrunken gibt es für Android und iOS, kostenlos für alle, die Wein
+          entdecken wollen.
+        </p>
+        <div class="btn-row">
+          <a class="btn btn--primary" href="https://play.google.com/store/apps/details?id=com.ausgetrunken" rel="noopener">Bei Google Play</a>
+          <a class="btn btn--primary" href="https://apps.apple.com/app/ausgetrunken/id6770325921" rel="noopener">Im App Store</a>
+        </div>
+        <p class="cta__note">Bitte genieße verantwortungsvoll.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========================================================== HELP ==== -->
+  <!-- The apps' "Hilfe" button opens this page, so support has to be on it. -->
+  <section class="section" id="hilfe">
+    <div class="shell">
+      <p class="kicker">Hilfe &amp; Kontakt</p>
+      <h2 class="section__title">Wir helfen dir weiter</h2>
 
       <div class="info-grid">
         <div class="info-tile">
-          <h3>Questions and support</h3>
+          <h3>Fragen und Support</h3>
           <p>
-            For anything about the app, your account or your data:
+            Zur App, zu deinem Konto oder zu deinen Daten:
             <a href="mailto:ausgetrunken@markono.dev">ausgetrunken@markono.dev</a>
           </p>
         </div>
 
         <div class="info-tile">
-          <h3>Where it applies</h3>
+          <h3>Rechtliches</h3>
           <p>
-            Ausgetrunken is offered through the App Store and Google Play in the
-            countries where it is listed there. The
-            <a href="privacy-policy.html#compliance">Privacy Policy</a> contains
-            specific sections for users in Switzerland, the EU/EEA, the United
-            Kingdom and South Africa. Wherever you use the app, you are
-            responsible for complying with local laws, in particular those on
-            alcohol. The terms are governed by Swiss law.
+            <a href="datenschutzerklaerung.html">Datenschutzerklärung</a> ·
+            <a href="privacy-policy.html" hreflang="en" lang="en">Privacy Policy</a> ·
+            <a href="terms-of-service.html" hreflang="en" lang="en">Terms of Service</a> (englisch) ·
+            <a href="legal/">alle Dokumente</a>
           </p>
         </div>
 
         <div class="info-tile">
-          <h3>About the developer</h3>
+          <h3>Konto löschen</h3>
           <p>
-            Ausgetrunken is built and maintained by Marko Nonninger —
-            <a href="https://markono.dev/" rel="noopener">markono.dev</a>
+            In der App unter deinem Profil, oder per E-Mail, falls du keinen Zugang
+            mehr hast. <a href="delete-account/">So funktioniert die Löschung</a>
           </p>
         </div>
       </div>
@@ -256,20 +326,20 @@
   <div class="shell site-footer__inner">
     <div class="site-footer__brand">
       <span class="brand__text">Ausgetrunken</span>
-      <span class="site-footer__tagline">Connecting wine lovers with local wineries</span>
+      <span class="site-footer__tagline">Weingüter, Weine und Events in deiner Nähe</span>
     </div>
 
-    <nav class="site-footer__links" aria-label="Documents">
-      <a href="about.html">About</a>
-      <a href="privacy-policy.html">Privacy Policy</a>
-      <a href="terms-of-service.html">Terms of Service</a>
-      <a href="delete-account/">Delete account</a>
+    <nav class="site-footer__links" aria-label="Rechtliches">
+      <a href="legal/">Rechtliches</a>
+      <a href="datenschutzerklaerung.html">Datenschutz</a>
+      <a href="terms-of-service.html" hreflang="en">Nutzungsbedingungen</a>
+      <a href="delete-account/">Konto löschen</a>
       <a href="https://markono.dev/" rel="noopener">markono.dev</a>
     </nav>
 
     <div class="site-footer__meta">
-      <span>&copy; <span id="year">2026</span> Marko Nonninger. All rights reserved.</span>
-      <span class="site-footer__built">Available on the App Store and Google Play · Governed by Swiss law</span>
+      <span>&copy; <span id="year">2026</span> Marko Nonninger. Alle Rechte vorbehalten.</span>
+      <span class="site-footer__built">Erhältlich im App Store und bei Google Play</span>
     </div>
   </div>
 </footer>

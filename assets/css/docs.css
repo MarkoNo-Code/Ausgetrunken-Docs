@@ -38,7 +38,7 @@
      4. Components      — buttons, icons, panels, badges
      5. Header & nav
      6. Doc hero
-     7. Landing & about
+     7. Landing         — product page, legal overview
      8. Legal documents — TOC, prose
      9. Footer
     10. Motion & print
@@ -385,18 +385,6 @@ img { max-width: 100%; height: auto; display: block; }
   margin-bottom: .5rem;
 }
 
-/* Technology badges on the about page. */
-.badges { display: flex; flex-wrap: wrap; gap: .5rem; margin-top: 1.2rem; }
-.badge {
-  font-family: var(--font-mono);
-  font-size: .78rem;
-  color: var(--muted);
-  background: var(--bg-alt);
-  border: 1px solid var(--line);
-  border-radius: 999px;
-  padding: .34em .95em;
-}
-
 
 /* ==================================================== 5. HEADER & NAV ==== */
 
@@ -619,7 +607,113 @@ img { max-width: 100%; height: auto; display: block; }
 .backlink:hover .icon { transform: translateX(-3px); }
 
 
-/* ================================================= 7. LANDING & ABOUT ==== */
+/* ======================================================== 7. LANDING ==== */
+
+/* The product page reuses the doc hero — same tinted band, same gold hairline —
+   and adds a second column for the label card. */
+.doc-hero--landing { padding-block: clamp(3rem, 8vw, 5.5rem); }
+.doc-hero--landing .doc-hero__inner {
+  max-width: none;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  align-items: center;
+  gap: clamp(2rem, 6vw, 5rem);
+}
+.doc-hero--landing h1 { font-size: clamp(2.6rem, 6.4vw, 4.1rem); max-width: 14ch; }
+.doc-hero--landing .doc-hero__lead { max-width: 36rem; }
+@media (max-width: 860px) {
+  .doc-hero--landing .doc-hero__inner { grid-template-columns: minmax(0, 1fr); }
+}
+
+/* A wine label: paper, a double rule, centred type. It carries no gold — the
+   hairline under the hero stays the only gold on the site. */
+.label-card {
+  width: min(19rem, 100%);
+  justify-self: center;
+  background: var(--bg);
+  border: 1px solid var(--line-strong);
+  outline: 1px solid var(--line-strong);
+  outline-offset: -9px;
+  border-radius: 4px;
+  box-shadow: var(--shadow-md);
+  padding: 2.6rem 2rem 2.4rem;
+  text-align: center;
+}
+.label-card p { margin: 0; }
+.label-card__icon {
+  width: 72px; height: 72px;
+  margin: 0 auto 1.4rem;
+  border-radius: 16px;
+}
+.label-card__kicker {
+  font-size: .64rem;
+  font-weight: 700;
+  letter-spacing: .22em;
+  text-transform: uppercase;
+  color: var(--muted);
+}
+.label-card__name {
+  font-family: var(--font-display);
+  font-size: 2.2rem;
+  font-weight: 600;
+  line-height: 1.1;
+  color: var(--ink-strong);
+}
+.label-card .label-card__name { margin-top: .5rem; }
+.label-card__rule {
+  display: block;
+  width: 3rem;
+  height: 1px;
+  background: var(--accent);
+  margin: 1.1rem auto;
+}
+.label-card__line {
+  font-family: var(--font-display);
+  font-style: italic;
+  font-size: 1.12rem;
+  color: var(--muted);
+}
+/* Once the hero stacks, the label would only repeat the brand below the text. */
+@media (max-width: 860px) {
+  .label-card { display: none; }
+}
+
+/* Numbered steps — the numerals are mono, like the section numbers in the
+   legal documents. */
+.steps {
+  display: grid;
+  gap: 1.6rem;
+  margin-top: 2.2rem;
+  counter-reset: step;
+}
+
+/* Rows of exactly four. auto-fit would leave one orphan on a row of its own
+   at most widths, so the column count steps 4 → 2 → 1 instead. */
+.steps,
+.info-grid.info-grid--four { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+@media (max-width: 1000px) {
+  .steps,
+  .info-grid.info-grid--four { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+@media (max-width: 560px) {
+  .steps,
+  .info-grid.info-grid--four { grid-template-columns: minmax(0, 1fr); }
+}
+.step {
+  counter-increment: step;
+  padding-top: 1.1rem;
+  border-top: 1px solid var(--line-strong);
+}
+.step::before {
+  content: counter(step, decimal-leading-zero);
+  display: block;
+  font-family: var(--font-mono);
+  font-size: .8rem;
+  color: var(--accent);
+  margin-bottom: .6rem;
+}
+.step h3 { font-size: 1.32rem; margin-bottom: .4rem; }
+.step p { color: var(--muted); font-size: .95rem; margin: 0; }
 
 .doc-cards {
   display: grid;
@@ -665,7 +759,7 @@ img { max-width: 100%; height: auto; display: block; }
 .doc-card__go .icon { width: 1em; height: 1em; transition: transform .18s ease; }
 .doc-card:hover .doc-card__go .icon { transform: translateX(3px); }
 
-/* Feature columns on the about page. */
+/* Feature columns on the product page. */
 .feature-grid {
   display: grid;
   grid-template-columns: repeat(auto-fit, minmax(17rem, 1fr));
@@ -683,6 +777,7 @@ img { max-width: 100%; height: auto; display: block; }
 .feature-card ul { display: flex; flex-direction: column; gap: .7rem; }
 .feature-card li { font-size: .95rem; line-height: 1.55; }
 .feature-card li strong { display: block; color: var(--ink-strong); }
+.feature-grid + .callout { max-width: 44rem; margin-top: 2.2rem; }
 
 .info-grid {
   display: grid;
@@ -695,6 +790,11 @@ img { max-width: 100%; height: auto; display: block; }
   border: 1px solid var(--line);
   border-radius: var(--radius);
   padding: 1.45rem 1.6rem;
+}
+.info-tile__icon {
+  color: var(--accent);
+  width: 26px; height: 26px;
+  margin-bottom: .8rem;
 }
 .info-tile h3 { font-size: 1.22rem; margin-bottom: .45rem; }
 .info-tile p { color: var(--muted); font-size: .95rem; margin: 0; }

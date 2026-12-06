@@ -10,6 +10,23 @@ Live seit 11.09.2026: GitHub Pages liefert diesen Stand aus, der Worker
 
 ---
 
+## 0. Produktseite (seit 06.12.2026)
+
+Die Startseite ist jetzt eine deutsche Produktseite, die Rechtsübersicht liegt
+unter `/legal/`. Offen:
+
+- [ ] **Screenshots.** Die Seite hat noch keine App-Bilder. Die vorhandenen in
+      `Ausgetrunken/shared-docs/design/screenshots/` taugen nicht dafür: englische
+      UI, Stand vor 0.5.0, Testdaten („Test Winery Google“) und ein echtes
+      Weingut mit Adresse. Braucht einen Demo-Datensatz mit deutscher UI, aus
+      dem dann auch Store- und Story-Bilder entstehen.
+- [ ] **`og:image`.** Ohne Vorschaubild sieht ein geteilter Link in Instagram,
+      Facebook oder WhatsApp nackt aus. Ein 1200×630-PNG, sobald Screenshots da sind.
+- [ ] **Eigene Adresse**, z. B. `ausgetrunken.markono.dev` als Custom Domain auf
+      GitHub Pages. Die alte Adresse leitet GitHub dann selbst um.
+- [ ] Englische Fassung der Produktseite, falls die App außerhalb des
+      deutschsprachigen Raums beworben wird.
+
 ## 1. Store-Konsolen
 
 Die alten Worker-URLs funktionieren dank Umleitung weiter. Trotzdem die direkten
