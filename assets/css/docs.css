@@ -678,6 +678,48 @@ img { max-width: 100%; height: auto; display: block; }
   .label-card { display: none; }
 }
 
+/* App gallery: one row of store graphics that scrolls sideways and snaps.
+   The track runs edge to edge, but its first image lines up with the shell —
+   the inset is the shell's own left edge, or the gutter on narrow screens. */
+.gallery__head {
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 1rem;
+}
+.gallery__nav { display: flex; gap: .5rem; flex: 0 0 auto; }
+.gallery__nav[hidden] { display: none; }
+.gallery__nav .icon-btn { width: 44px; height: 44px; }
+
+.gallery__track {
+  --inset: max(var(--gutter), calc((100% - var(--shell)) / 2 + var(--gutter)));
+  display: flex;
+  gap: 1.2rem;
+  margin: 0;
+  padding: 2rem var(--inset) 1.4rem;
+  overflow-x: auto;
+  overscroll-behavior-x: contain;
+  scroll-snap-type: x mandatory;
+  scroll-padding-inline: var(--inset);
+  scrollbar-width: thin;
+  scrollbar-color: var(--line-strong) transparent;
+}
+.gallery__track:focus-visible { outline-offset: -3px; }
+.gallery__item {
+  flex: 0 0 clamp(13rem, 22vw, 16rem);
+  scroll-snap-align: start;
+}
+.gallery__item img {
+  width: 100%;
+  height: auto;
+  border-radius: var(--radius);
+  background: #0b0a0a; /* the graphics' own ground, shown while they load */
+  box-shadow: var(--shadow-md);
+}
+@media (max-width: 700px) {
+  .gallery__nav { display: none; } /* swiping is the control on a phone */
+}
+
 /* Numbered steps — the numerals are mono, like the section numbers in the
    legal documents. */
 .steps {

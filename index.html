@@ -14,6 +14,11 @@
 <meta property="og:url" content="https://markono-code.github.io/Ausgetrunken-Docs/">
 <meta property="og:title" content="Ausgetrunken — Weingüter, Weine und Events in deiner Nähe">
 <meta property="og:description" content="Weingüter entdecken, Weine stöbern, zu Weinproben anmelden. Für Android und iOS.">
+<meta property="og:image" content="https://markono-code.github.io/Ausgetrunken-Docs/assets/img/og-ausgetrunken.jpg">
+<meta property="og:image:width" content="1024">
+<meta property="og:image:height" content="500">
+<meta property="og:image:alt" content="Ausgetrunken: Weingüter, Weine und Events aus deiner Region">
+<meta name="twitter:card" content="summary_large_image">
 
 <!-- Safari on iOS shows its own "Open / Get" banner for the app. -->
 <meta name="apple-itunes-app" content="app-id=6770325921">
@@ -132,6 +137,37 @@
         <p class="label-card__line">Entdecken, verkosten, wiederkommen</p>
       </div>
     </div>
+  </section>
+
+  <!-- ======================================================= GALLERY ==== -->
+  <!-- The Play Store graphics (demo data), exported from the app repo. Where
+       they come from and how to re-export them: README → Bilder. -->
+  <section class="section section--alt gallery" aria-labelledby="gallery-title">
+    <div class="shell gallery__head">
+      <div>
+        <p class="kicker">Ein Blick in die App</p>
+        <h2 class="section__title" id="gallery-title">So sieht Ausgetrunken aus</h2>
+      </div>
+      <!-- Shown by docs.js; without JavaScript the row still scrolls. -->
+      <div class="gallery__nav" hidden>
+        <button type="button" class="icon-btn" data-gallery-step="-1" aria-controls="gallery" aria-label="Vorherige Bilder">
+          <svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M19 12H6M11.5 5.5 5 12l6.5 6.5"/></svg>
+        </button>
+        <button type="button" class="icon-btn" data-gallery-step="1" aria-controls="gallery" aria-label="Nächste Bilder">
+          <svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12h13M12.5 5.5 19 12l-6.5 6.5"/></svg>
+        </button>
+      </div>
+    </div>
+
+    <ul class="gallery__track" id="gallery" tabindex="0" aria-label="Bilder aus der App">
+      <li class="gallery__item"><img src="assets/img/app/01-weingueter.jpg" width="540" height="960" decoding="async" alt="Weingüter entdecken: Liste der Weingüter in deiner Region mit Fotos und Adresse"></li>
+      <li class="gallery__item"><img src="assets/img/app/06-events.jpg" width="540" height="960" decoding="async" alt="Events: Weinproben und Feste in deiner Nähe, mit freien Plätzen und Warteliste"></li>
+      <li class="gallery__item"><img src="assets/img/app/02-karte.jpg" width="540" height="960" decoding="async" alt="Kartensuche: Weingüter auf der Karte, mit der Vorschau eines Weinguts"></li>
+      <li class="gallery__item"><img src="assets/img/app/04-weindetails.jpg" width="540" height="960" loading="lazy" decoding="async" alt="Jeder Wein im Detail: Rebsorte, Alkohol, Aromen und Preis"></li>
+      <li class="gallery__item"><img src="assets/img/app/07-check-in.jpg" width="540" height="960" loading="lazy" decoding="async" alt="Event-Anmeldung: der Check-in-Code für den Eingang"></li>
+      <li class="gallery__item"><img src="assets/img/app/05-bewertungen.jpg" width="540" height="960" loading="lazy" decoding="async" alt="Ehrliche Bewertungen: Sterne und Kommentare zu einem Wein"></li>
+      <li class="gallery__item"><img src="assets/img/app/03-weingut.jpg" width="540" height="960" loading="lazy" decoding="async" alt="Direkt vom Weingut: Profil mit Beschreibung, Adresse und Kontakt"></li>
+    </ul>
   </section>
 
   <!-- ===================================================== DISCOVER ==== -->

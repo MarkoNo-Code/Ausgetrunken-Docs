@@ -36,8 +36,8 @@ ohne Login und ohne installierte App erreichbar bleiben.
 Ausgetrunken-Docs/
 ├── assets/
 │   ├── css/docs.css     # das gesamte Design, ein File
-│   ├── js/docs.js       # nur Theme-Umschalter und Jahreszahl
-│   └── img/             # App-Icon und Favicon
+│   ├── js/docs.js       # Theme-Umschalter, Galerie-Buttons, Jahreszahl
+│   └── img/             # App-Icon, Favicon, Vorschaubild, app/ = Galerie
 ├── index.html           # Produktseite (DE)
 ├── legal/index.html     # Übersicht Rechtliches (EN)
 ├── about.html           # Weiterleitung auf /
@@ -45,6 +45,7 @@ Ausgetrunken-Docs/
 ├── datenschutzerklaerung.html
 ├── terms-of-service.html
 ├── delete-account/index.html
+├── stories/<version>/   # Release-Stories für Instagram/Facebook (siehe unten)
 ├── _cloudflare/         # Redirect-Worker, wird nicht ausgeliefert (siehe Hosting)
 └── _config.yml
 ```
@@ -56,6 +57,25 @@ setzt — ohne das blitzt beim Laden das falsche Theme auf.
 
 Privacy Policy und Datenschutzerklärung sind **zwei Fassungen desselben Texts**.
 Wer eine ändert, zieht die andere im selben Commit nach.
+
+## Bilder
+
+Die Galerie auf der Startseite und das Vorschaubild für geteilte Links
+(`og:image`) sind die Play-Store-Grafiken aus
+`Ausgetrunken/shared-docs/design/playstore/DE/`. Sie zeigen nur Demodaten. Dort ist
+die Quelle; hier liegen verkleinerte JPEGs, weil die Originale 1–2 MB pro Bild
+haben. Ändern sich die Store-Grafiken, neu exportieren (aus dem Ordner `DE/`):
+
+```
+sips -Z 960 -s format jpeg -s formatOptions 78 P01-Weingueter.png --out <Docs>/assets/img/app/01-weingueter.jpg
+sips -s format jpeg -s formatOptions 82 Feature-Graphic.png --out <Docs>/assets/img/og-ausgetrunken.jpg
+```
+
+`P08-Fuer-Winzer` fehlt bewusst: Es zeigt denselben Bildschirm wie `P03-Weingut`.
+
+`stories/<version>/` füllt das Story-Skript der App
+(`Ausgetrunken/shared-docs/marketing/STORY_PIPELINE.md`). Instagram holt Bilder nur
+über eine öffentliche URL ab, deshalb liegen sie hier.
 
 ## Hosting
 
